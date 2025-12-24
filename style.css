@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-align: center;
+}
+body{
+    background: gray;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.wrapper{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(rgb(199, 250, 250),rgb(155, 246, 246), rgb(109, 249, 249), rgb(0, 217, 255));
+    height: 400px;
+    width: 400px;
+    border-radius: 20px;
+}
+.wrapper h1{
+    color: rgb(2, 2, 227);
+    height: 20%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px 20px 0 0;
+}
+.card{
+    background: pink;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 85%;
+    width: 100%;
+    border-bottom: 1px solid gray;
+}
+.card p{
+    width: 100%;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card h3{
+    position: absolute;
+    width: 100%;
+    bottom: 10%;
+    padding: 5px 10px;
+    text-align: end;
+    box-sizing: border-box;
+    word-break: break-all;
+    overflow: break-all;
+}
+#spinner {
+    width: 40px;
+    height: 40px;
+    border: 5px solid rgba(0, 0, 0, 0.2);
+    border-top: 5px solid blue;
+    border-radius: 50%;
+    margin: 20px auto;
+    animation: spin 1s linear infinite;
+    display: none;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.btn{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10px;
+}
+button{
+    background: rgba(4, 0, 248, 0.251);
+    margin: 7px auto;
+    padding: 10px;
+    border: none;
+    border-radius: 20px;
+    width: 40%;
+    height: 80%;
+    font-size: 1.5em;
+    font-weight: bolder;
+    cursor: pointer;
+}
+
+@media (max-width: 300px){
+    .wrapper{
+        height: 100%;
+    }
+}
